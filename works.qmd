@@ -32,7 +32,7 @@ title-block-banner: images/banner_works_new.jpg
 
 ### 2026
 
-- Woohyung Kim and Sang-Il Lee, 2026, "ML-SAS: A machine-learning-based spatial autocorrelation statistic for mixed-type data," *Geographical Analysis*, 58:e70062. <https://doi.org/10.1111/gean./70062> [{{< bi file-pdf-fill >}}](papers/2026_05_GA_김우형_이상일.pdf)
+- Woohyung Kim and Sang-Il Lee, 2026, "ML-SAS: A machine-learning-based spatial autocorrelation statistic for mixed-type data," *Geographical Analysis*, 58:e70062. [https://doi.org/10.1111/gean70062](https://doi.org/10.1111/gean.70062){.uri} [{{< bi file-pdf-fill >}}](papers/2026_05_GA_김우형_이상일.pdf)
 
 - 이상일ㆍ구형모ㆍ이소영ㆍ조대헌, 2026, "국가 내 지역 인구추계를 위한 출산력 및 사망력 설정 방법의 국제 비교," 한국지리학회지, 15(3), 499–521. <https://doi.org/10.25202/JAKG.15.3.8>. [{{< bi file-pdf-fill >}}](papers/2026_04_한국지리학회지_이상일_구형모_이소영_조대헌.pdf)
 
