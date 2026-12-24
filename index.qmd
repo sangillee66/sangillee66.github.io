@@ -31,6 +31,10 @@ about:
 
 - Adjunct Professor, [Integrated Major of Applied Data Science](https://gsds.snu.ac.kr/integrated/), [Graduate School of Data Science](https://gsds.snu.ac.kr/), [Seoul National University](https://www.snu.ac.kr/)
 
+## Lab
+
+- [Spatial Data Science Lab at Seoul National University](https://snu-sdslab.snu.ac.kr/)
+
 ## Education
 
 - Ph.D., 2001, [Department of Geography](https://geography.osu.edu/), [The Ohio State University](https://www.osu.edu/)
