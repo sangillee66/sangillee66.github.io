@@ -20,6 +20,12 @@ about:
     - text: GitHub
       icon: github
       url: "https://github.com/sangillee66"
+    - text: Google Scholar
+      icon: mortarboard
+      url: "https://scholar.google.co.kr/citations?user=gb4QsEQAAAAJ&hl=ko"    
+    - text: ResearchGate
+      icon: journal-text
+      url: "https://www.researchgate.net/profile/Sang-Il-Lee-11"
 ---
 
 ::: column-page
