@@ -39,8 +39,8 @@ website:
 format:
   html:
     theme: 
-      light: [flatly, custom_basic_pretendard.scss]
-      dark: [darkly, custom_basic_pretendard.scss]
+      light: [zephyr, custom_basic_pretendard.scss]
+      dark: [slate, custom_basic_pretendard.scss]
     css: styles.css
     toc: true
 
