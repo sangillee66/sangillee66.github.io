@@ -30,6 +30,10 @@ title-block-banner: images/banner_works_new.jpg
 
 > Click on [{{< bi file-pdf-fill size=1.5rem >}}](https://get.adobe.com/reader/) to download each paper.
 
+### 2027
+
+- Hyeyun Kang, Hyeongmo Koo, Daeheon Cho, and Sang-Il Lee, 2027, "Incorporating spatio-temporal population dynamics into deep learning models for small-area population forecasting," *Computers, Environment and Urban Systems*, 131:102533. <https://doi.org/10.1016/j.compenvurbsys.2026.102533>. [{{< bi file-pdf-fill >}}](papers/2027_01_CEUS_Kang_Koo_Cho_Lee.pdf)
+
 ### 2026
 
 - Woohyung Kim and Sang-Il Lee, 2026, "ML-SAS: A machine-learning-based spatial autocorrelation statistic for mixed-type data," *Geographical Analysis*, 58:e70062. [https://doi.org/10.1111/gean70062](https://doi.org/10.1111/gean.70062){.uri} [{{< bi file-pdf-fill >}}](papers/2026_05_GA_김우형_이상일.pdf)
